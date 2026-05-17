@@ -1,0 +1,7 @@
+transformers
+peft
+accelerate
+gradio
+torch
+sentencepiece
+protobuf
